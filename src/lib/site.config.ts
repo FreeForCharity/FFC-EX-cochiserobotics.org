@@ -206,7 +206,7 @@ export const siteConfig: SiteConfig = {
     'Cochise Robotics Association is a nonprofit organization in Hereford, Arizona.',
   // No custom domain yet (public/CNAME absent), so the site is served from
   // the GitHub Pages project URL.
-  url: 'https://freeforcharity.github.io',
+  url: 'https://cochiserobotics.org',
   twitterHandle: '',
   // Listed in `pending`: the charity has not published a contact email.
   contactEmail: '',
