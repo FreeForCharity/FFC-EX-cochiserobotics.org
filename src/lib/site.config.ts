@@ -195,13 +195,14 @@ export const siteConfig: SiteConfig = {
   // of its own, so there is no self-description to quote yet.
   name: 'Cochise Robotics Association',
   tagline: 'Nonprofit Organization',
-  mission: 'Cochise Robotics Association is a nonprofit organization in Hereford, Arizona.',
+  mission:
+    'Cochise Robotics Association is a nonprofit organization in Hereford, Arizona, listed among the sponsors of FIRST Robotics Competition Team 1726 at Buena High School.',
   // Empty = the footer's Donate / Volunteer links email contactEmail instead
   // (plain text while no email is configured). Both are listed in `pending`.
   donationUrl: '',
   volunteerUrl: '',
   description:
-    'Cochise Robotics Association is a nonprofit organization in Hereford, Arizona. Learn about Cochise Robotics Association and how to support its work.',
+    'Cochise Robotics Association is a nonprofit organization in Hereford, Arizona. Learn about FIRST Robotics Competition Team 1726, the N.E.R.D.S. at Buena High School in Sierra Vista, and how to reach the club.',
   shortDescription:
     'Cochise Robotics Association is a nonprofit organization in Hereford, Arizona.',
   // No custom domain yet (public/CNAME absent), so the site is served from
@@ -210,7 +211,16 @@ export const siteConfig: SiteConfig = {
   twitterHandle: '',
   // Listed in `pending`: the charity has not published a contact email.
   contactEmail: '',
-  keywords: ['Cochise Robotics Association', 'robotics', 'Cochise County', 'nonprofit'],
+  keywords: [
+    'Cochise Robotics Association',
+    'robotics',
+    'Cochise County',
+    'nonprofit',
+    'FRC Team 1726',
+    'N.E.R.D.S.',
+    'Buena High School',
+    'Sierra Vista',
+  ],
   themeColor: '#ffffff',
   vulnerabilityDisclosurePath: '/vulnerability-disclosure-policy',
   social: [],
