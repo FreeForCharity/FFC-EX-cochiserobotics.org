@@ -202,7 +202,7 @@ export const siteConfig: SiteConfig = {
   donationUrl: '',
   volunteerUrl: '',
   description:
-    'Cochise Robotics Association is a nonprofit organization in Hereford, Arizona. Learn about FIRST Robotics Competition Team 1726, the N.E.R.D.S. at Buena High School in Sierra Vista, and how to reach the club.',
+    'Cochise Robotics Association is a nonprofit organization in Hereford, Arizona. Learn about the robotics teams it supports in Cochise County, including FIRST Robotics Competition Team 1726, the N.E.R.D.S. at Buena High School in Sierra Vista.',
   shortDescription:
     'Cochise Robotics Association is a nonprofit organization in Hereford, Arizona.',
   // No custom domain yet (public/CNAME absent), so the site is served from
@@ -220,6 +220,8 @@ export const siteConfig: SiteConfig = {
     'N.E.R.D.S.',
     'Buena High School',
     'Sierra Vista',
+    'Bisbee',
+    'Tombstone',
   ],
   themeColor: '#ffffff',
   vulnerabilityDisclosurePath: '/vulnerability-disclosure-policy',
