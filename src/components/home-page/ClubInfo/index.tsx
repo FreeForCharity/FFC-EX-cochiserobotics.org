@@ -20,6 +20,35 @@ export const clubLinks = [
   },
 ] as const
 
+// Public coverage of the team. Titles are as published; dates are the month
+// each article was posted (the 2009 article covers that year's "Lunacy" game).
+export const clubNews = [
+  {
+    source: 'Sierra Vista Herald',
+    date: 'March 2019',
+    title: 'Buena NERDS to battle best in the world',
+    href: 'https://www.myheraldreview.com/news/classroom/buena-nerds-to-battle-best-in-the-world/article_4de51e46-525d-11e9-9650-b36b1adb77c6.html',
+  },
+  {
+    source: 'Sierra Vista Herald',
+    date: 'March 2018',
+    title: 'Buena robotics team takes on competition season',
+    href: 'https://www.myheraldreview.com/news/classroom/buena-robotics-team-takes-on-competition-season/article_87c052c0-3314-11e8-85ec-67a32b320242.html',
+  },
+  {
+    source: 'Sierra Vista Herald',
+    date: '2009 season',
+    title: "Prepared for lunacy: Buena's N.E.R.D.S. unveil new robot and gear up for competitions",
+    href: 'https://www.myheraldreview.com/prepared-for-lunacy-buena-s-n-e-r-d-s-unveil-new-robot-and-gear/article_f831bf9b-c8fa-54c7-a189-e6fe2c3000fa.html',
+  },
+  {
+    source: 'FIRST',
+    date: '2017',
+    title: 'Excellence in Engineering Award at the Arizona West Regional',
+    href: 'https://frc-events.firstinspires.org/2017/AZPX/awards',
+  },
+] as const
+
 export const school = {
   name: 'Buena High School',
   district: 'Sierra Vista Unified School District',
@@ -88,6 +117,20 @@ const ClubInfo = () => {
               <a className="underline" href={link.href} {...externalLinkProps}>
                 {link.label}
               </a>
+            </li>
+          ))}
+        </ul>
+
+        <h3 className="text-[28px] mb-4">In the news</h3>
+        <ul className="list-disc pl-6 text-[18px] mb-8">
+          {clubNews.map((item) => (
+            <li key={item.href} className="mb-2">
+              <a className="underline" href={item.href} {...externalLinkProps}>
+                {item.title}
+              </a>{' '}
+              <span className="text-gray-600">
+                ({item.source}, {item.date})
+              </span>
             </li>
           ))}
         </ul>
