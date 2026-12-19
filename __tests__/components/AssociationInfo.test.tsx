@@ -33,4 +33,17 @@ describe('AssociationInfo', () => {
       expect(anchor).toHaveAttribute('rel', 'noopener noreferrer')
     }
   })
+
+  it('asks the association to contact Free For Charity about its tax status', () => {
+    render(<AssociationInfo />)
+    expect(
+      screen.getByRole('heading', { name: 'Tax-exempt status needs to be re-established' })
+    ).toBeInTheDocument()
+    const anchor = screen.getByRole('link', { name: siteConfig.supportedBy.name })
+    expect(anchor).toHaveAttribute('href', siteConfig.supportedBy.url)
+  })
+
+  it('makes no 501(c)(3) claim in the site config', () => {
+    expect(siteConfig.taxStatusLabel).toBe('')
+  })
 })

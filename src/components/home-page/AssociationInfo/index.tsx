@@ -70,6 +70,22 @@ const AssociationInfo = () => {
           This page brings together what is publicly known about those teams. The association has
           not published its own description yet, so this page will change when it does.
         </p>
+        <aside
+          aria-labelledby="tax-status-heading"
+          className="border-l-4 border-[#2EA3F2] bg-gray-50 p-4 text-[18px] mb-8"
+        >
+          <h3 id="tax-status-heading" className="text-[22px] font-[600] mb-2">
+            Tax-exempt status needs to be re-established
+          </h3>
+          <p>
+            {siteConfig.name}&apos;s federal 501(c)(3) tax-exempt status is not current. If you are
+            involved with the association, contact{' '}
+            <a className="underline" href={siteConfig.supportedBy.url}>
+              {siteConfig.supportedBy.name}
+            </a>{' '}
+            for help re-establishing it.
+          </p>
+        </aside>
 
         <h3 className="text-[28px] mb-4">Robotics teams in Cochise County</h3>
         <ul className="list-disc pl-6 text-[18px] mb-8">

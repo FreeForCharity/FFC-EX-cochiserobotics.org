@@ -232,8 +232,11 @@ export const siteConfig: SiteConfig = {
   ein: '',
   phone: { display: '', tel: '' },
   addresses: [],
-  // IRS 501(c)(3), ruling 2007-08 (ProPublica, Cochise Robotics Association).
-  taxStatusLabel: 'a US 501c3 Non Profit',
+  // No 501(c)(3) claim. EIN 45-0563069 (ruling 2007-08) shows as automatically
+  // revoked for missed annual filings on Candid's GuideStar profile (checked
+  // 2026-12-18). The home page asks the association to contact Free For
+  // Charity for help re-establishing it.
+  taxStatusLabel: '',
   guidestar: {
     profileUrl: '',
     directProfileUrl: '',
