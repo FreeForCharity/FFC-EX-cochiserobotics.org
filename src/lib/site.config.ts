@@ -195,22 +195,34 @@ export const siteConfig: SiteConfig = {
   // of its own, so there is no self-description to quote yet.
   name: 'Cochise Robotics Association',
   tagline: 'Nonprofit Organization',
-  mission: 'Cochise Robotics Association is a nonprofit organization in Hereford, Arizona.',
+  mission:
+    'Cochise Robotics Association is a nonprofit organization in Hereford, Arizona, listed among the sponsors of FIRST Robotics Competition Team 1726 at Buena High School.',
   // Empty = the footer's Donate / Volunteer links email contactEmail instead
   // (plain text while no email is configured). Both are listed in `pending`.
   donationUrl: '',
   volunteerUrl: '',
   description:
-    'Cochise Robotics Association is a nonprofit organization in Hereford, Arizona. Learn about Cochise Robotics Association and how to support its work.',
+    'Cochise Robotics Association is a nonprofit organization in Hereford, Arizona. Learn about the robotics teams it supports in Cochise County, including FIRST Robotics Competition Team 1726, the N.E.R.D.S. at Buena High School in Sierra Vista.',
   shortDescription:
     'Cochise Robotics Association is a nonprofit organization in Hereford, Arizona.',
   // No custom domain yet (public/CNAME absent), so the site is served from
   // the GitHub Pages project URL.
-  url: 'https://freeforcharity.github.io',
+  url: 'https://cochiserobotics.org',
   twitterHandle: '',
   // Listed in `pending`: the charity has not published a contact email.
   contactEmail: '',
-  keywords: ['Cochise Robotics Association', 'robotics', 'Cochise County', 'nonprofit'],
+  keywords: [
+    'Cochise Robotics Association',
+    'robotics',
+    'Cochise County',
+    'nonprofit',
+    'FRC Team 1726',
+    'N.E.R.D.S.',
+    'Buena High School',
+    'Sierra Vista',
+    'Bisbee',
+    'Tombstone',
+  ],
   themeColor: '#ffffff',
   vulnerabilityDisclosurePath: '/vulnerability-disclosure-policy',
   social: [],
@@ -220,8 +232,11 @@ export const siteConfig: SiteConfig = {
   ein: '',
   phone: { display: '', tel: '' },
   addresses: [],
-  // IRS 501(c)(3), ruling 2007-08 (ProPublica, Cochise Robotics Association).
-  taxStatusLabel: 'a US 501c3 Non Profit',
+  // No 501(c)(3) claim. EIN 45-0563069 (ruling 2007-08) shows as automatically
+  // revoked for missed annual filings on Candid's GuideStar profile (checked
+  // 2026-12-18). The home page asks the association to contact Free For
+  // Charity for help re-establishing it.
+  taxStatusLabel: '',
   guidestar: {
     profileUrl: '',
     directProfileUrl: '',
